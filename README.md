@@ -111,7 +111,7 @@ Do not set `TESTING=1` for a real run: it replaces the embedding model with a st
 
 ## Tests and validation
 
-The commands, what each suite covers and the latest verified results are in [docs/TESTING.md](docs/TESTING.md). Latest exact-build result (commit `9bae325`, fresh worktree): **1470 passed, 4 skipped, 0 failed** backend; ruff, Bandit, gitleaks, integrity scripts and the frozen-hash line-ending audit clean.
+The commands, what each suite covers and the latest verified results are in [docs/TESTING.md](docs/TESTING.md). Latest result (commit `8f2db76`, fresh clone, 8 December 2026, `TESTING=1 uv run pytest -q`): **1905 passed, 4 skipped, 1 xfailed, 0 failed** backend, of which 1562 outside `tests/e2e/`. The earlier exact-build check (commit `9bae325`: 1470 passed, 4 skipped; ruff, Bandit, gitleaks, integrity scripts and the frozen-hash line-ending audit clean) is recorded in [docs/TESTING.md](docs/TESTING.md).
 
 ```bash
 TESTING=1 uv run pytest -q          # backend (TESTING=1 is correct for tests only)
