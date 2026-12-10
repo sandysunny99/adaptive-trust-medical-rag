@@ -6,6 +6,12 @@
 
 Status: the safe-abstention build is **frozen at `baf6c93`** (2026-10-19). The live application runs end to end with real providers and real embeddings and abstains safely on the synthetic test cases. It does **not** yet release evidence-backed answers, because no drug-relationship record has been approved by the researcher. See [Project status](#project-status).
 
+| Status | Research prototype · E3 (integration-tested) |
+|---|---|
+| Verified | 1905 backend tests pass with `TESTING=1`; CI runs ruff, the test suite and Trivy |
+| Not verified | Clinical validity of any answer; no answer is released until a researcher approves a relationship record |
+| Data | A frozen 14-chunk corpus from DailyMed, PubMed and openFDA (source URLs not yet verified) and synthetic test cases; no patient data |
+
 ---
 
 ## Research Question
